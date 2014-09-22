@@ -77,3 +77,14 @@ public class BootstrapCSSProvider implements IWebResourcesFileSystemProvider {
 }
 ```
 
+# When webResourcesProviders is used ?
+
+webResourcesProviders is used for completion, hyperlink, text hover for : 
+
+ * script/@src
+ * link/@href
+ * img/@src
+
+and for */@class only when : 
+
+ * HTML doesn't contains link/@href CSS styles.
