@@ -42,7 +42,7 @@ public class BootstrapCSSProvider implements IWebResourcesProvider {
 
 	@Override
 	public IResource[] getResources(IWebResourcesContext context) {
-                IFile htmlFile = context.getHtmlFile();
+		IFile htmlFile = context.getHtmlFile();
 		IProject project = htmlFile.getProject();
 		IFile f = project.getFile(new Path("bootstrap.css"));
 		return new IResource[] { f };
