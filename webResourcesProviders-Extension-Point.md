@@ -35,14 +35,14 @@ import org.eclipse.core.resources.IProject;
 import org.eclipse.core.resources.IResource;
 import org.eclipse.core.runtime.Path;
 import org.eclipse.wst.html.webresources.core.WebResourceType;
-import org.eclipse.wst.html.webresources.core.providers.IWebResourcesProvider;import org.eclipse.wst.html.webresources.core.providers.WebResourcesProviderContext;
+import org.eclipse.wst.html.webresources.core.providers.IWebResourcesProvider;import org.eclipse.wst.html.webresources.core.providers.IWebResourcesContext ;
 import org.eclipse.wst.xml.core.internal.provisional.document.IDOMNode;
 
 public class BootstrapCSSProvider implements IWebResourcesProvider {
 
 	@Override
-	public IResource[] getResources(IDOMNode htmlNode, IFile htmlFile,
-			WebResourceType resourceType, WebResourcesProviderContext context) {
+	public IResource[] getResources(IWebResourcesContext context) {
+                IFile htmlFile = context.getHtmlFile();
 		IProject project = htmlFile.getProject();
 		IFile f = project.getFile(new Path("bootstrap.css"));
 		return new IResource[] { f };
@@ -63,14 +63,13 @@ import java.io.File;
 import org.eclipse.core.resources.IFile;
 import org.eclipse.wst.html.webresources.core.WebResourceType;
 import org.eclipse.wst.html.webresources.core.providers.IWebResourcesFileSystemProvider;
-import org.eclipse.wst.html.webresources.core.providers.WebResourcesProviderContext;
+import org.eclipse.wst.html.webresources.core.providers.IWebResourcesContext;
 import org.eclipse.wst.xml.core.internal.provisional.document.IDOMNode;
 
 public class BootstrapCSSProvider implements IWebResourcesFileSystemProvider {
 
 	@Override
-	public File[] getResources(IDOMNode htmlNode, IFile htmlFile,
-			WebResourceType resourceType, WebResourcesProviderContext context) {
+	public File[] getResources(IWebResourcesContext context) {
 		File f = new File("D:/bootstrap.css");
 		return new File[] { f };
 	}
