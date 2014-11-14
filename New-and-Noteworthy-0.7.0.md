@@ -1,4 +1,4 @@
-Here's a list of the most noteworthy things in the 0.7.0 release which will be available for download on ?. You can see [issues for 0.7.0](https://github.com/angelozerr/tern.java/issues?milestone=5&page=1&state=closed)
+Here's a list of the most noteworthy things in the 0.7.0 release which will be available for download on ?. You can see [issues for 0.7.0](https://github.com/angelozerr/eclipse-wtp-webresources/milestones/0.7.0)
 
 # Performance improvment
 
