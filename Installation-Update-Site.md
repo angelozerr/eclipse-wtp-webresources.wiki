@@ -9,10 +9,10 @@ WTP Web Resources provides 2 Update Site for install it :
 
 Update site for 0.7.0-SNAPSHOT is available at http://oss.opensagres.fr/eclipse-wtp-webresources/0.7.0-SNAPSHOT/
 
-See [New and Noteworthy](https://github.com/angelozerr/tern.java/wiki/New-and-Noteworthy-0.7.0) for more information.
+See [New and Noteworthy](https://github.com/angelozerr/eclipse-wtp-webresources/wiki/New-and-Noteworthy-0.7.0) for more information.
 
 ## 0.6.0 on 05/10/2014 (released)
 
 Update site for 0.6.0 is available at http://oss.opensagres.fr/eclipse-wtp-webresources/0.6.0/
 
-See [New and Noteworthy](https://github.com/angelozerr/tern.java/wiki/New-and-Noteworthy-0.6.0) for more information.
+See [New and Noteworthy](https://github.com/angelozerr/eclipse-wtp-webresources/wiki/New-and-Noteworthy-0.6.0) for more information.
