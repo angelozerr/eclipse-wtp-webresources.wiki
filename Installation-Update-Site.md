@@ -2,16 +2,22 @@
 
 WTP Web Resources provides 2 Update Site for install it :
 
- * use http://oss.opensagres.fr/eclipse-wtp-webresources/0.6.0/ if you wish to install the last release.
- * use http://oss.opensagres.fr/eclipse-wtp-webresources/0.7.0-SNAPSHOT/ if you wish to install the current version which is not released.
+ * use http://oss.opensagres.fr/eclipse-wtp-webresources/0.7.0/ if you wish to install the last release.
+ * use http://oss.opensagres.fr/eclipse-wtp-webresources/0.8.0-SNAPSHOT/ if you wish to install the current version which is not released.
 
-## 0.7.0-SNAPSHOT (snapshot)
+## 0.8.0-SNAPSHOT (snapshot)
 
-Update site for 0.7.0-SNAPSHOT is available at http://oss.opensagres.fr/eclipse-wtp-webresources/0.7.0-SNAPSHOT/
+Update site for 0.8.0-SNAPSHOT is available at http://oss.opensagres.fr/eclipse-wtp-webresources/0.8.0-SNAPSHOT/
+
+See [New and Noteworthy](https://github.com/angelozerr/eclipse-wtp-webresources/wiki/New-and-Noteworthy-0.8.0) for more information.
+
+## 0.7.0 at 11/02/2014 (released)
+
+Update site for 0.7.0 is available at http://oss.opensagres.fr/eclipse-wtp-webresources/0.7.0/
 
 See [New and Noteworthy](https://github.com/angelozerr/eclipse-wtp-webresources/wiki/New-and-Noteworthy-0.7.0) for more information.
 
-## 0.6.0 on 05/10/2014 (released)
+## 0.6.0 at 10/05/2014 (released)
 
 Update site for 0.6.0 is available at http://oss.opensagres.fr/eclipse-wtp-webresources/0.6.0/
 
