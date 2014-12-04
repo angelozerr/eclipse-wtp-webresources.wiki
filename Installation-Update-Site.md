@@ -3,7 +3,10 @@
 WTP Web Resources provides 2 Update Site for install it :
 
  * use http://oss.opensagres.fr/eclipse-wtp-webresources/0.7.0/ if you wish to install the last release.
- * use http://oss.opensagres.fr/eclipse-wtp-webresources/0.8.0-SNAPSHOT/ if you wish to install the current version which is not released.
+(Or `http://www.nodeclipse.org/updates/anide/` composite repository supported by @Nodeclipse,
+[sources](https://github.com/Nodeclipse/www.nodeclipse.org/tree/gh-pages/updates/anide) )
+ * use http://oss.opensagres.fr/eclipse-wtp-webresources/0.8.0-SNAPSHOT/ if you wish to install the current version which is not released.  
+(Or similarly `http://www.nodeclipse.org/updates/anide/SNAPSHOT/`)
 
 ## 0.8.0-SNAPSHOT (snapshot)
 
