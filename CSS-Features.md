@@ -30,7 +30,7 @@ Eclipse WTP WebResources can validate **CSS className and Id** inside WTP HTML e
 
 ![Class Validation](images/ClassValidation.png)
 
-See [WTP Web Resources Validator](WTPWebResourcesValidator) to customize the validation.
+See [WTP Web Resources Validator](WebResourcesPreferences#validation) to customize the validation.
 
 # CSS files with link
 
@@ -52,4 +52,4 @@ Eclipse WTP WebResources can validate **link/@href** inside WTP HTML editor :
 
 ![CSS File Validation](images/CSSFileValidation.png)
 
-See [WTP Web Resources Validator](WTPWebResourcesValidator) to customize the validation.
+See [WTP Web Resources Validator](WebResourcesPreferences#validation) to customize the validation.

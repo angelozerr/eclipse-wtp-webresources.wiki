@@ -18,4 +18,4 @@ Eclipse WTP WebResources can validate **script/@src** inside WTP HTML editor :
 
 ![Script File Validation](images/ScriptFileValidation.png)
 
-See [WTP Web Resources Validator](WTPWebResourcesValidator) to customize the validation.
+See [WTP Web Resources Validator](WebResourcesPreferences#validation) to customize the validation.
