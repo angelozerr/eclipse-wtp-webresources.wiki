@@ -3,8 +3,8 @@
 - [Preferences](WebResourcesPreferences)
 - **Features**
     - [CSS](CSS-Features)
-    - [Scripts](Scripts-Features)
-    - [Images](Images-Features)
+    - [Script](Script-Features)
+    - [Image](Image-Features)
 - **Extension Points**    
     - [Web Resources Finder Type Provider](webResourcesFinderTypeProvider)
     - [Web Resources Providers](webResourcesProviders)
