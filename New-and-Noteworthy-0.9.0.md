@@ -1,1 +1,1 @@
-Here's a list of the most noteworthy things in the 0.9.0 release which will be available for download on ?. You can see [issues for 0.9.0](https://github.com/angelozerr/eclipse-wtp-webresources/milestones/0.9.0)
+Here's a list of the most noteworthy things in the 0.9.0 release which will be available for download on 04/16/2015. You can see [issues for 0.9.0](https://github.com/angelozerr/eclipse-wtp-webresources/milestones/0.9.0)

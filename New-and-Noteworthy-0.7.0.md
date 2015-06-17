@@ -1,4 +1,4 @@
-Here's a list of the most noteworthy things in the 0.7.0 release which will be available for download on ?. You can see [issues for 0.7.0](https://github.com/angelozerr/eclipse-wtp-webresources/milestones/0.7.0)
+Here's a list of the most noteworthy things in the 0.7.0 release which is available for download since 12/02/2014. You can see [issues for 0.7.0](https://github.com/angelozerr/eclipse-wtp-webresources/milestones/0.7.0)
 
 # Performance improvment
 
