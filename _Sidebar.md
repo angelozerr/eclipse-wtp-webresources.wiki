@@ -1,4 +1,4 @@
-## WTP Web Resources
+## Web Resources
 - [Installation Update Site](Installation-Update-Site)
 - [Preferences](WebResourcesPreferences)
 - **Features**
