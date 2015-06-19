@@ -1,1 +1,1 @@
-Here's a list of the most noteworthy things in the 0.10.0 release which will isavailable for download since 06/18/2015. You can see [issues for 0.10.0](https://github.com/angelozerr/eclipse-wtp-webresources/milestones/0.10.0)
+Here's a list of the most noteworthy things in the 0.10.0 release which is available for download since 06/18/2015. You can see [issues for 0.10.0](https://github.com/angelozerr/eclipse-wtp-webresources/milestones/0.10.0)
