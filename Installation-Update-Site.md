@@ -2,19 +2,25 @@
 
 WTP Web Resources provides 2 Update Site for install it :
 
- * use http://oss.opensagres.fr/eclipse-wtp-webresources/0.10.0/ if you wish to install the last release.
+ * use http://oss.opensagres.fr/eclipse-wtp-webresources/1.0.0/ if you wish to install the last release.
 (Or `http://www.nodeclipse.org/updates/anide/` composite repository supported by @Nodeclipse,
 [sources](https://github.com/Nodeclipse/www.nodeclipse.org/tree/gh-pages/updates/anide) )
- * use http://oss.opensagres.fr/eclipse-wtp-webresources/1.0.0-SNAPSHOT/ if you wish to install the current version which is not released.  
+ * use http://oss.opensagres.fr/eclipse-wtp-webresources/1.0.1-SNAPSHOT/ if you wish to install the current version which is not released.  
 (Or similarly `http://www.nodeclipse.org/updates/anide/SNAPSHOT/`)
 
-## 1.0.0-SNAPSHOT (snapshot)
+## 1.0.1-SNAPSHOT (snapshot)
 
-Update site for 1.0.0-SNAPSHOT is available at http://oss.opensagres.fr/eclipse-wtp-webresources/1.0.0-SNAPSHOT/
+Update site for 1.0.0-SNAPSHOT is available at http://oss.opensagres.fr/eclipse-wtp-webresources/1.0.1-SNAPSHOT/
 
-See [New and Noteworthy](https://github.com/angelozerr/eclipse-wtp-webresources/wiki/New-and-Noteworthy-0.10.0) for more information.
+See [New and Noteworthy](https://github.com/angelozerr/eclipse-wtp-webresources/wiki/New-and-Noteworthy-1.0.1) for more information.
 
-## 0.10.0  at 06/19/2015 (released)
+## 1.0.0 at 09/01/2015 (released)
+
+Update site for 1.0.0 is available at http://oss.opensagres.fr/eclipse-wtp-webresources/1.0.0/
+
+See [New and Noteworthy](https://github.com/angelozerr/eclipse-wtp-webresources/wiki/New-and-Noteworthy-1.0.0) for more information.
+
+## 0.10.0 at 06/19/2015 (released)
 
 Update site for 0.10.0 is available at http://oss.opensagres.fr/eclipse-wtp-webresources/0.10.0/
 
