@@ -9,6 +9,7 @@
     - [Web Resources Finder Type Provider](webResourcesFinderTypeProvider)
     - [Web Resources Providers](webResourcesProviders)
 - **New and Noteworthy**
+    - [1.0.1](New-and-Noteworthy-1.0.1)
     - [1.0.0](New-and-Noteworthy-1.0.0)
     - [0.10.0](New-and-Noteworthy-0.10.0)
     - [0.9.0](New-and-Noteworthy-0.9.0)
