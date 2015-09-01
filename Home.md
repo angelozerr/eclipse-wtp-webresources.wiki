@@ -1,17 +1,1 @@
 ## WTP Web Resources
-- [Installation Update Site](Installation-Update-Site)
-- [Preferences](WebResourcesPreferences)
-- **Features**
-    - [CSS](CSS-Features)
-    - [Script](Script-Features)
-    - [Image](Image-Features)
-- **Extension Points**    
-    - [Web Resources Finder Type Provider](webResourcesFinderTypeProvider)
-    - [Web Resources Providers](webResourcesProviders)
-- **New and Noteworthy**
-    - [1.0.0](New-and-Noteworthy-1.0.0)
-    - [0.10.0](New-and-Noteworthy-0.10.0)
-    - [0.9.0](New-and-Noteworthy-0.9.0)
-    - [0.8.0](New-and-Noteworthy-0.8.0)
-    - [0.7.0](New-and-Noteworthy-0.7.0)
-    - [0.6.0](New-and-Noteworthy-0.6.0)
